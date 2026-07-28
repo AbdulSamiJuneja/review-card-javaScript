@@ -1,5 +1,295 @@
-*{
+/* *{
     margin: 0;
     padding: 0;
     box-sizing:border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f1f5f8;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+
+h1 {
+    font-size: 2.2rem;
+    color: #102a43;
+    margin-bottom: 30px;
+    position: relative;
+    text-transform: capitalize;
+}
+
+h1::after {
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70px;
+    height: 4px;
+    background-color: #49a6e9;
+}
+
+
+.container {
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 550px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+
+.profile-image {
+    position: relative;
+    width: 130px;
+    height: 130px;
+    margin: 0 auto 20px auto;
+}
+
+.profile-image::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    background: #49a6e9;
+    position: absolute;
+    top: -4px;
+    right: -8px;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+
+.profile-image::after {
+    content: "”";
+    position: absolute;
+    top: 10px;
+    left: -5px;
+    width: 30px;
+    height: 30px;
+    background: #49a6e9;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    line-height: 1;
+    z-index: 3;
+    font-family: sans-serif;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    position: relative;
+    z-index: 2;
+}
+
+
+.name {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #102a43;
+    letter-spacing: 1px;
+    text-transform: capitalize;
+    margin-bottom: 5px;
+}
+
+.field {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #49a6e9;
+    margin-bottom: 15px;
+    letter-spacing: 1.5px;
+}
+
+.info {
+    font-size: 0.95rem;
+    color: #617d98;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+
+.button {
+    margin-bottom: 15px;
+}
+
+.button button {
+    background: transparent;
+    border: none;
+    font-size: 1.5rem;
+    color: #49a6e9;
+    cursor: pointer;
+    margin: 0 10px;
+    transition: color 0.2s ease;
+}
+
+.button button:hover {
+    color: #102a43;
+}
+
+.rating button {
+    background: #e4f2fe;
+    color: #49a6e9;
+    border: 1px solid #49a6e9;
+    padding: 6px 16px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.rating button:hover {
+    background: #49a6e9;
+    color: #ffffff;
+} */
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f1f5f9;
+    color: #334155;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+    color: #0f172a;
+    letter-spacing: 1px;
+    position: relative;
+}
+
+h1::after {
+    content: '';
+    width: 60px;
+    height: 4px;
+    background-color: #3b82f6;
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+/* Card Container */
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 450px;
+    padding: 30px 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+/* Profile Image Styling */
+.profile-image {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 15px auto;
+    position: relative;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #3b82f6;
+    box-shadow: 0 4px 10px rgba(59, 130, 246, 0.25);
+}
+
+/* User Info Styling */
+.name {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1e293b;
+    text-transform: capitalize;
+    margin-bottom: 4px;
+}
+
+.field {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #3b82f6;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.info {
+    font-size: 0.95rem;
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    min-height: 70px; /* Text change hotey waqt card jump na kare */
+}
+
+/* Buttons Container */
+.button {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.prev-btn, .next-btn {
+    background: transparent;
+    border: none;
+    font-size: 1.5rem;
+    color: #3b82f6;
+    cursor: pointer;
+    padding: 5px 12px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.prev-btn:hover, .next-btn:hover {
+    background-color: #eff6ff;
+}
+
+.prev-btn:active, .next-btn:active {
+    transform: scale(0.9);
+}
+
+/* Rating Button Styling */
+.rating button {
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rating button:hover {
+    background-color: #2563eb;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
 }
